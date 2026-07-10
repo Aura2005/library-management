@@ -5,7 +5,7 @@ Spring Boot, Spring Data JPA, and MySQL.
 
 ## Tech Stack
 - Java 26
-- Spring Boot 3.3 (Web, Data JPA, Validation)
+- Spring Boot 4.1.0 (Web, Data JPA, Validation)
 - Microsoft SQL
 - Maven
 - JUnit + Mockito (unit tests)
